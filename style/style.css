@@ -1,0 +1,1023 @@
+:root {
+  --color-white1: #fdfcff;
+  --color-white2: #ffffff;
+  --color-grey-1: #9998b1;
+  --color-grey-2: #efeff9;
+  --color-black: #0d0619;
+
+  --color-purple1: #f2ebff;
+  --color-purple2: #533ca9;
+  --color-purple3: #30215f;
+
+  --color-blue1: #e6f9f2;
+  --color-blue2: #00afc1;
+
+  --color-beige: #fdecd8;
+
+  --font-primary: "Poppins", sans-serif;
+  --font-secondary: "Love Ya Like A Sister", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: auto;
+  color: var(--color-black);
+  background-color: var(--color-white1);
+}
+
+.main-header {
+  padding: 1rem 0;
+}
+
+.link-right {
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+}
+
+.header-container {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.main-navigation {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  font-family: var(--font-primary);
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--color-black);
+  font-weight: 16px;
+}
+
+.nav-link:hover {
+  color: var(--color-purple2);
+}
+
+.download-button-header {
+  background-color: var(--color-purple2);
+  color: var(--color-white2);
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  border: none;
+}
+
+.download-button-header:hover {
+  background-color: var(--color-purple3);
+}
+
+.main-content {
+  padding: 4rem 0;
+}
+
+.content-container {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  padding: 0 2rem;
+}
+
+.guide-image-section {
+  display: flex;
+  justify-content: center;
+}
+
+.guide-mockup {
+  max-width: 400px;
+  width: 100%;
+}
+
+.guide-cover {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.form-section {
+  padding: 2rem;
+}
+
+.main-title {
+  font-family: "Love Ya Like A Sister", sans-serif;
+  font-size: 2.5rem;
+  color: var(--color-purple3);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.main-text {
+  font-size: 1.1rem;
+  color: var(--color-purple3);
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.download-form {
+  width: 100%;
+}
+
+.form-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  font-weight: 100;
+  margin-bottom: 0.5rem;
+  color: var(--color-black);
+}
+
+.form-input {
+  padding: 0.8rem;
+  border: 2px solid var(--color-grey-1);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-purple2);
+}
+
+.checkbox-section {
+  margin-bottom: 2rem;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  cursor: pointer;
+}
+
+.form-checkbox {
+  margin-top: 0.2rem;
+  transform: scale(1.2);
+}
+
+.checkbox-text {
+  font-size: 0.9rem;
+  color: var(--color-black);
+  line-height: 1.4;
+}
+
+.download-button-main {
+  background-color: var(--color-purple2);
+  color: var(--color-white1);
+  border: none;
+  padding: 1rem 1rem;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+}
+
+.download-button-main:hover {
+  background-color: var(--color-purple3);
+}
+
+.statistics-section {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.stats-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 24px;
+  background-color: var(--color-white1);
+  border-radius: 4px;
+  border: 0.5px solid var(--color-purple3);
+  margin-bottom: 2rem;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 70%;
+  height: 100%;
+  background-color: var(--color-purple3);
+}
+
+.stats-number {
+  font-family: "Love Ya Like A Sister", sans-serif;
+  display: inline-block;
+
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--color-black);
+  margin-bottom: 0.5rem;
+}
+
+.stats-description {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--color-black);
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.stats-detail {
+  font-size: 1rem;
+  color: var(--color-black);
+  margin-bottom: 1rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.impostor-section {
+  padding: 4rem 0;
+}
+
+.impostor-container {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  padding: 0 2rem;
+}
+
+.impostor-info {
+  font-family: var(--font-primary);
+}
+
+.impostor-title {
+  font-family: var(--font-secondary);
+  font-size: 2rem;
+  color: var(--color-black);
+  margin-bottom: 1.2rem;
+}
+.impostor-text {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.download-button-impostor {
+  background-color: var(--color-purple2);
+  color: var(--color-white2);
+  padding: 0.7rem 1.4rem;
+  border-radius: 22px;
+  font-weight: 600;
+  border: none;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+.download-button-impostor:hover {
+  background-color: var(--color-purple3);
+}
+.impostor-image-block {
+  background: var(--color-beige);
+  border-radius: 6px;
+  padding: 0.7rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.impostor-image {
+  width: 100%;
+  max-width: 390px;
+  height: auto;
+  border-radius: 9px;
+  object-fit: cover;
+}
+
+.manifest-section {
+  padding: 3.5rem 0 1.5rem 0;
+}
+
+.manifest-title {
+  font-family: var(--font-secondary);
+  font-size: 1.5rem;
+  color: var(--color-black);
+  text-align: left;
+  max-width: 1170px;
+  margin: 0 auto 2.5rem auto;
+  padding-left: 2rem;
+}
+.manifest-container {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 0 2rem;
+}
+
+.manifest-card {
+  background: var(--color-white1);
+  border-radius: 12px;
+  box-shadow: 0 2px 16px var(--color-black);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  font-family: var(--font-primary);
+}
+
+.manifest-icon {
+  font-size: 2.1rem;
+  margin-bottom: 0.8rem;
+}
+
+.manifest-heading {
+  color: var(--color-purple3);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+.manifest-text {
+  color: var(--color-black);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.consequence-section {
+  padding: 4rem 0;
+}
+.consequence-container {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  padding: 0 2rem;
+}
+.consequence-image-block {
+  background: var(--color-beige);
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.3rem;
+}
+.consequence-image {
+  width: 521px;
+  height: 197px;
+  object-fit: none;
+  border-radius: 8px;
+}
+.consequence-info {
+  font-family: var(--font-primary);
+}
+.consequence-title {
+  font-family: var(--font-secondary);
+  font-size: 1.5rem;
+  color: var(--color-black);
+  margin-bottom: 1.2rem;
+}
+.consequence-text {
+  font-size: 1rem;
+  color: var(--color-black);
+  line-height: 1.8;
+}
+
+.discover-section {
+  padding: 4rem 0 2rem 0;
+}
+.discover-title {
+  font-family: var(--font-secondary);
+  font-size: 1.5rem;
+  color: var(--color-black);
+  text-align: left;
+  max-width: 1170px;
+  margin: 0 auto 2.5rem auto;
+  padding-left: 2rem;
+}
+.discover-container {
+  max-width: 1170px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  padding: 0 2rem 2rem 2rem;
+}
+.discover-card {
+  background: var(--color-white1);
+  border-radius: 12px;
+  box-shadow: 0 3px 14px var(--color-grey-2);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  font-family: var(--font-primary);
+}
+.discover-icon {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+}
+.discover-heading {
+  font-size: 1rem;
+  color: var(--color-purple3);
+  font-weight: 600;
+}
+
+.download-button-discover {
+  background-color: var(--color-purple2);
+  color: var(--color-white2);
+  border: none;
+  padding: 1rem 2.1rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 1.14rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px var(--color-grey-2);
+}
+
+.download-button-discover:hover {
+  background-color: var(--color-purple3);
+}
+
+/* jj */
+
+.guide-benefit-section {
+  padding: 4rem 0 2rem 0;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+.guide-benefit-title {
+  font-family: var(--font-secondary);
+  color: var(--color-black);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  margin-left: 2rem;
+}
+
+.guide-benefit-sub {
+  font-family: var(--font-primary);
+  color: var(--color-black);
+  font-size: 1.08rem;
+  margin-bottom: 2.5rem;
+  margin-left: 2rem;
+  max-width: 700px;
+}
+
+.guide-benefit-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 0 2rem 2rem 2rem;
+}
+
+.guide-benefit-card {
+  background: var(--color-white1);
+  border-radius: 14px;
+  box-shadow: 0 2px 14px 0 var(--color-grey-2);
+  padding: 2rem 1.3rem;
+  font-family: var(--font-primary);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.guide-benefit-icon {
+  font-size: 2.5rem;
+  color: var(--color-blue2);
+  margin-bottom: 1rem;
+}
+
+.guide-benefit-heading {
+  color: var(--color-purple3);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+  font-family: var(--font-primary);
+}
+
+.guide-benefit-text {
+  color: var(--color-black);
+  font-size: 0.98rem;
+  font-weight: 400;
+}
+
+.guide-benefit-cta {
+  display: flex;
+  justify-content: flex-start;
+  padding: 2rem 2rem 0 2rem;
+}
+
+.guide-benefit-button {
+  background-color: var(--color-purple2);
+  color: var(--color-white2);
+  border: none;
+  padding: 1rem 2.1rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 1.14rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px var(--color-grey-2);
+}
+
+.guide-benefit-button:hover {
+  background-color: var(--color-purple3);
+}
+
+/* kkk */
+
+.avis {
+  padding: 4rem 0 0 0;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+.avis-titre {
+  font-family: var(--font-secondary);
+  font-size: 1.5rem;
+  color: var(--color-black);
+  margin-bottom: 2rem;
+  margin-left: 2rem;
+}
+.avis-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  padding: 0 2rem;
+}
+.avis-carte {
+  background: var(--color-white1);
+  border-radius: 16px;
+  box-shadow: 0 2px 14px 0 var(--color-grey-2);
+  padding: 2rem 1.7rem 1.5rem 1.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.avis-profil {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+.avis-avatar {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  background: var(--color-beige);
+}
+.avis-nom {
+  font-family: var(--font-secondary);
+  color: var(--color-black);
+  font-weight: 600;
+  font-size: 1rem;
+}
+.avis-metier {
+  color: var(--color-grey-1);
+  font-size: 0.97rem;
+}
+.avis-texte {
+  font-size: 1rem;
+  color: var(--color-black);
+}
+.avis-liste {
+  padding-left: 1.1em;
+  margin-top: 0.7em;
+  color: var(--color-black);
+  font-size: 0.98rem;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+.apropos {
+  padding: 5rem 0 2rem 0;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+.apropos-titre {
+  font-family: var(--font-secondary);
+  color: var(--color-black);
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  margin-left: 2rem;
+}
+.apropos-conteneur {
+  display: grid;
+  grid-template-columns: 1.3fr 1.5fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  padding: 0 2rem;
+}
+.apropos-texte-gauche,
+.apropos-texte-centre {
+  font-family: var(--font-primary);
+  color: var(--color-black);
+  font-size: 1.08rem;
+}
+.apropos-bouton {
+  margin-top: 2rem;
+  background: var(--color-purple2);
+  color: var(--color-white1);
+  padding: 0.85rem 1.7rem;
+  border-radius: 25px;
+  font-weight: 600;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.apropos-bouton:hover {
+  background-color: var(--color-purple3);
+}
+.apropos-image-bloc {
+  padding: 0.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.apropos-image {
+  width: 347px;
+  height: 376px;
+}
+
+.faq {
+  padding: 4rem 0 6rem 0;
+  max-width: 950px;
+  margin: 0 auto;
+}
+.faq-titre {
+  font-family: var(--font-secondary);
+  font-size: 1.3rem;
+  color: var(--color-black);
+  margin-bottom: 2.2rem;
+  margin-left: 2rem;
+}
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.faq-item {
+  background: var(--color-white1);
+  border-radius: 13px;
+  box-shadow: 0 2px 14px 0 var(--color-grey-2);
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  padding: 0;
+  overflow: hidden;
+}
+.faq-item[open] {
+  box-shadow: 0 3px 25px 0 var(--color-black);
+}
+.faq-question {
+  cursor: pointer;
+  padding: 1.4rem 2rem 1.4rem 2rem;
+  font-weight: 500;
+  color: var(--color-purple3);
+  display: flex;
+  align-items: center;
+  font-size: 1.08rem;
+  position: relative;
+}
+.faq-question:after {
+  content: "";
+  flex-shrink: 0;
+  margin-left: auto;
+  border: solid var(--color-purple2);
+  border-width: 0 2.5px 2.5px 0;
+  padding: 4px;
+  display: inline-block;
+  transform: rotate(45deg);
+}
+.faq-item[open] > .faq-question:after {
+  transform: rotate(-135deg);
+}
+.faq-reponse {
+  padding: 1rem 2rem 1.4rem 2rem;
+  color: var(--color-black);
+  font-size: 1.01rem;
+}
+
+.cta-footer {
+  padding: 5rem 0 2rem 0;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+.cta-footer-container {
+  margin: 0 auto;
+  max-width: 1450px;
+  border-radius: 18px;
+  background: var(--color-white2);
+  box-shadow: 0 6px 24px 0 rgba(85, 71, 138, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3.2rem 2rem 2.8rem 2rem;
+  gap: 2.1rem;
+}
+
+.cta-footer-title {
+  font-family: var(--font-secondary);
+  color: var(--color-black);
+  font-size: 1.5rem;
+  font-weight: 400;
+  text-align: center;
+}
+
+.cta-footer-button {
+  background-color: var(--color-purple2);
+  color: var(--color-white2);
+  border: none;
+  border-radius: 38px;
+  padding: 1rem 3.3rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  font-family: var(--font-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  cursor: pointer;
+}
+
+.cta-footer-button:hover {
+  background-color: var(--color-purple3);
+}
+
+.main-footer {
+  background: var(--color-white1);
+  font-family: var(--font-primary);
+  margin-top: 0;
+  width: 100vw;
+  color: var(--color-black);
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem 1.3rem 2rem;
+}
+
+.footer-logo-block {
+  text-align: left;
+}
+
+.footer-logo {
+  height: auto;
+}
+
+.footer-heading {
+  font-family: var(--font-secondary);
+  color: var(--color-black);
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-bottom: 0.9rem;
+}
+
+.footer-legal-block,
+.footer-contact-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer-link {
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  color: var(--color-black);
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.footer-link-active,
+.footer-link:hover {
+  color: var(--color-purple2);
+}
+
+.footer-contact {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  flex-wrap: wrap;
+  font-size: 1rem;
+}
+
+.footer-contact-name {
+  font-weight: 500;
+  color: var(--color-black);
+}
+
+.footer-contact-phone,
+.footer-contact-mail {
+  color: var(--color-black);
+}
+
+.footer-linkedin img {
+  width: 28px;
+  height: 28px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.7rem;
+}
+
+.footer-bottom {
+  width: 100vw;
+  background: var(--color-black);
+  color: var(--color-white1);
+  font-size: 1.17rem;
+  padding: 1.1rem 2rem 0.8rem 2rem;
+  text-align: left;
+}
+a:focus-visible {
+  outline: 2.5px solid red;
+  outline-offset: 2px;
+  background: var(--color-purple1);
+}
+.boss {
+  font-size: 0.8rem;
+}
+@media (max-width: 900px) {
+  .main-title {
+    font-size: 1.8rem;
+  }
+
+  .form-section {
+    padding: 1rem;
+  }
+
+  .download-button-header,
+  .download-button-main {
+    padding: 0.8rem 1.2rem;
+    font-size: 1rem;
+  }
+
+  /* jj */
+  .manifest-container,
+  .discover-container {
+    grid-template-columns: 1fr;
+  }
+  .download-button-discover {
+    font-size: 1rem;
+    padding: 0.6rem 1.2rem;
+  }
+  /* jj */
+
+  .guide-benefit-list {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .guide-benefit-title,
+  .guide-benefit-sub {
+    margin-left: 1rem;
+  }
+  .guide-benefit-cta {
+    padding: 2rem 1rem 0 1rem;
+    justify-content: center;
+  }
+
+  /* kkk */
+
+  .apropos-conteneur {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .avis,
+  .apropos,
+  .faq {
+    padding: 2rem 0 1rem 0;
+  }
+  .avis-titre,
+  .apropos-titre,
+  .faq-titre {
+    margin-left: 1rem;
+  }
+  .avis-list,
+  .apropos-conteneur,
+  .faq-list {
+    padding: 0 1rem;
+  }
+
+  /* kkk */
+
+  .cta-footer {
+    max-width: 98vw;
+    padding: 2.1rem 0.4rem 1.8rem 0.4rem;
+  }
+  .cta-footer-title {
+    font-size: 1.18rem;
+    padding: 0 0.2rem;
+  }
+  .cta-footer-button {
+    font-size: 1rem;
+    padding: 0.8rem 1.5rem;
+  }
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+    padding: 2.5rem 1rem 1.2rem 1rem;
+  }
+  .footer-logo-block,
+  .footer-legal-block,
+  .footer-contact-block {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .footer-nav {
+    justify-content: center;
+    gap: 1rem;
+  }
+  .footer-contact {
+    flex-direction: column;
+    gap: 0.65rem;
+    font-size: 1rem;
+  }
+  .footer-heading {
+    font-size: 1.28rem;
+  }
+  .footer-bottom {
+    font-size: 1rem;
+    padding: 0.7rem 1rem 0.7rem 1rem;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-white1: #16111c;
+    --color-white2: #211b29;
+    --color-grey-1: #b1a9e3;
+    --color-grey-2: #312654;
+    --color-black: #fdfcff;
+
+    --color-purple1: #2e2159;
+    --color-purple2: #a895fd;
+    --color-purple3: #cdbefa;
+
+    --color-blue1: #223f41;
+    --color-blue2: #18e3fa;
+
+    --color-beige: #5b4650;
+  }
+}
